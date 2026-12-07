@@ -27,7 +27,7 @@ CREATE TABLE cliente (
                          CONSTRAINT ck_cliente_tipo CHECK (tipo_cliente IN ('PARTICULAR', 'EMPRESA'))
 );
 
--- Datos comunes de todos los pedidos (el código es la clave: formato TOR-0000, COC-0000, CBK-0000)
+-- Datos comunes de todos los pedido (el código es la clave: formato TOR-0000, COC-0000, CBK-0000)
 CREATE TABLE pedido (
                         codigo        CHAR(8)     NOT NULL,
                         id_tipo       INT         NOT NULL,
