@@ -19,8 +19,7 @@ CREATE TABLE tipo_pedido (
 -- Entidad relacionada: un cliente puede tener varios pedidos
 CREATE TABLE cliente (
                          rut             VARCHAR(10)  NOT NULL,
-                         nombres 	    VARCHAR(100) NOT NULL,
-                         apellidos 	    VARCHAR(100) NOT NULL,
+                         nombre_completo VARCHAR(100) NOT NULL,
                          telefono        CHAR(9)      NOT NULL,
                          tipo_cliente    VARCHAR(12)  NOT NULL,
                          CONSTRAINT pk_cliente PRIMARY KEY (rut),
